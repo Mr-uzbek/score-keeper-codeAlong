@@ -8,9 +8,12 @@
   </head>
   <body>
     <main>
+      <section class="container"> 
+      <img src="./img.avif" alt="Ping pong image">
+      <div class="">
       <h1><span id="p1Display">0</span> to <span id="p2Display">0</span></h1>
 
-      <select>
+      <select id="playto">
         <option value="3">3</option>
         <option value="5">5</option>
         <option value="7">7</option>
@@ -20,6 +23,11 @@
       <button id="p1Button">Player 1</button>
       <button id="p2Button">Player 2</button>
       <button id="reset">Reset</button>
+      <p id="winnerMessage">🏆 Which Player WINS! 🏆</p>
+
+      </div>
+      </section>
+
     </main>
     <script src="script.js"></script>
   </body>
